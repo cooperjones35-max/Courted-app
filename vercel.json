@@ -1,5 +1,5 @@
 {
   "functions": {
-    "api/nba.js": { "maxDuration": 30 }
+    "api/nba.js": { "maxDuration": 200 }
   }
 }
